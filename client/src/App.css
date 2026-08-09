@@ -1,0 +1,6 @@
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; padding:0; }
+.app-root { max-width: 860px; margin: 24px auto; padding: 16px; }
+header { display:flex; justify-content:space-between; align-items:center; }
+.plans { list-style:none; padding:0; }
+.plan { padding:8px; border-bottom:1px solid #eee; }
+.small { color:#666; font-size:0.9rem; }

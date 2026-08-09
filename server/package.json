@@ -1,0 +1,21 @@
+{
+  "name": "gym-class-booker-server",
+  "version": "0.1.0",
+  "description": "Backend server tooling and DB layer for Gym Class Booker",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.2.2"
+  },
+  "scripts": {
+    "dev": "node ./src/index.js",
+    "start": "NODE_ENV=production node ./src/index.js",
+    "test": "node --test ./tests/api.test.js"
+  }
+}
